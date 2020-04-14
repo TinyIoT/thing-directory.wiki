@@ -1,1 +1,1 @@
-TBA
+![LinkSmart Thing Directory Component Diagram](https://github.com/linksmart/thing-directory/wiki/figures/component-diagram.jpg)
