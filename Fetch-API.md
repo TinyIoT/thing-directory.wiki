@@ -45,7 +45,7 @@ Response:
 
 #### GET /td?fetch=$[?(@.title=='Terrace Temperature Sensor' && @.created=~/2020-03-10/)].id
 Query `id` of TDs with title `Terrace Temperature Sensor` and created after `2020-03-10`
-```
+```json
 {
     "items": [
         "urn:example:terrace/temperature"
