@@ -1,3 +1,5 @@
+The Thing Directory API currently supports querying Thing Descriptions using JSONPath expressions.
+
 | Text | JSONPath | XPath (Not Implemented) |
 |---|---|---|
 | TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')]` | `//*[title='Terrace Temperature Sensor']`|
