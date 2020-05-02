@@ -163,7 +163,7 @@ Query `id` and `properties` of TDs with title `Terrace Temperature Sensor`.
                 "forms": [
                     {
                         "contentType": "application/senml+json",
-                        "href": "https://bimerr.fit.fraunhofer.de/hds/data/terrace/temperature",
+                        "href": "https://example.com/data/terrace/temperature",
                         "op": [
                             "readproperty"
                         ]
