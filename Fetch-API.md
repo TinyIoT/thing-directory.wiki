@@ -1,4 +1,12 @@
-JSONPath Examples
+| Text | JSONPath | XPath (Not Implemented) |
+|---|---|---|
+| TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')]` | ? |
+| TDs with title ending with `Temperature Sensor` | `$[?(@.title=~/.*Temperature Sensor/)` | ? |
+| `id` of TDs with title ending with `Temperature Sensor` and created after `2020-03-10` | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)].id` | ? |
+| `href` of all TDs | `$..href` | ? |
+| `id` and `properties` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | ? |
+
+### JSONPath Examples
 
 #### GET `/td?fetch=$[?(@.title=='Terrace Temperature Sensor')]`
 Query TDs with title `Terrace Temperature Sensor`.
