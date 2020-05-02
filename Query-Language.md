@@ -1,12 +1,14 @@
 The Thing Directory API currently supports querying Thing Descriptions using JSONPath expressions.
 
-| Text | JSONPath | XPath (Not Implemented) |
+| Text | JSONPath | XPath* (Not Implemented) |
 |---|---|---|
 | TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')]` | `//*[title='Terrace Temperature Sensor']`|
 | TDs with title ending with `Temperature Sensor` | `$[?(@.title=~/.*Temperature Sensor/)` | `//*[ends-with(title, 'Temperature Sensor')]` |
 | `id` of TDs with title ending with `Temperature Sensor` and created after `2020-03-10` | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)].id` | `//*[ends-with(title, 'Temperature Sensor') and starts-with(created, '2020-03-10')]` |
 | `href` of all TDs | `$..href` | `//href` |
 | `id` and `properties` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `//*[title='Terrace Temperature Sensor']/id \| //*[title='Terrace Temperature Sensor']/properties` |
+
+**Note for XPath: The sample expressions assume `{"items": [TD]}` as input in contrast to `[TD]` for JSONPath. This may be changed with XPath 3.1 which should support array as root element.**
 
 ### JSONPath Result Examples
 
