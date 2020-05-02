@@ -1,12 +1,12 @@
 | Text | JSONPath | XPath (Not Implemented) |
 |---|---|---|
-| TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')]` | ? |
-| TDs with title ending with `Temperature Sensor` | `$[?(@.title=~/.*Temperature Sensor/)` | ? |
-| `id` of TDs with title ending with `Temperature Sensor` and created after `2020-03-10` | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)].id` | ? |
-| `href` of all TDs | `$..href` | ? |
-| `id` and `properties` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | ? |
+| TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')]` | `//*[title='Terrace Temperature Sensor']`|
+| TDs with title ending with `Temperature Sensor` | `$[?(@.title=~/.*Temperature Sensor/)` | `//*[ends-with(title, 'Temperature Sensor')]` |
+| `id` of TDs with title ending with `Temperature Sensor` and created after `2020-03-10` | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)].id` | `//*[ends-with(title, 'Temperature Sensor') and starts-with(created, '2020-03-10')]` |
+| `href` of all TDs | `$..href` | `//href` |
+| `id` and `properties` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `//*[title='Terrace Temperature Sensor']/id \| //*[title='Terrace Temperature Sensor']/properties` |
 
-### JSONPath Examples
+### JSONPath Result Examples
 
 #### GET `/td?fetch=$[?(@.title=='Terrace Temperature Sensor')]`
 Query TDs with title `Terrace Temperature Sensor`.
