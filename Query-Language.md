@@ -8,7 +8,7 @@ The Thing Directory API currently supports querying Thing Descriptions using JSO
 | `href` of all TDs | `$..href` | `//href` |
 | `id` and `properties` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `//*[title='Terrace Temperature Sensor']/id \| //*[title='Terrace Temperature Sensor']/properties` |
 
-**Note for XPath: The sample expressions assume `{"items": [TD]}` as input in contrast to `[TD]` for JSONPath. This may be changed with XPath 3.1 which should support array as root element.**
+**Note for XPath: The sample expressions assume `{"items": [TD]}` as input in contrast to `[TD]` for JSONPath. This may be improved with XPath 3.1 which should support array as root element.**
 
 ### JSONPath Result Examples
 
