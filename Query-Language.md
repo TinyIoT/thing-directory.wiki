@@ -153,9 +153,8 @@ The Thing Directory API currently supports querying Thing Descriptions using JSO
 
 
 #### Query `id` and `properties` of TDs with title `Terrace Temperature Sensor`
-**Note: The structure of the results may not be desired and difficult to consume when there are more than one TD matching the query.**
+**Note: The structure of the results may not be as desired and difficult to consume when there are more than one TD matching the query.**
 
-Result for JSONPath:
 ```json
 {
     "items": [
