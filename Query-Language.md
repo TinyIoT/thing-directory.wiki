@@ -1,17 +1,16 @@
 The Thing Directory API currently supports querying Thing Descriptions using JSONPath expressions.
 
-| Text | JSONPath | XPath* (Not Implemented) |
+| Text | JSONPath | XPath 3.0 |
 |---|---|---|
-| IDs of all TDs | `$..id` | `//id` |
+| `id` of all TDs | `$..id` | `//id` |
 | TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')]` | `//*[title='Terrace Temperature Sensor']` |
+| `id` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].id` | `//*[title='Terrace Temperature Sensor']/id` |
 | TDs with title ending with `Temperature Sensor` | `$[?(@.title=~/.*Temperature Sensor/)` | `//*[ends-with(title, 'Temperature Sensor')]` |
-| `id` of TDs with title ending with `Temperature Sensor` and created after `2020-03-10` | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)].id` | `//*[ends-with(title, 'Temperature Sensor') and starts-with(created, '2020-03-10')]` |
-| `href` of all TDs | `$..href` | `//href` |
+| TDs with title ending with `Temperature Sensor` and created in March 2020 | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)]` | `//*[ends-with(title, 'Temperature Sensor') and starts-with(created, '2020-03-10')]` |
 | `id` and `properties` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `//*[title='Terrace Temperature Sensor']/id \| //*[title='Terrace Temperature Sensor']/properties` |
+| `href` of all TDs | `$..href` | `//href` |
 
-**Note for XPath: The sample expressions assume `{"items": [TD]}` as input in contrast to `[TD]` for JSONPath. This may be improved with XPath 3.1 which should support array as root element.**
-
-### JSONPath Result Examples
+### Example Results
 
 #### GET `/td?fetch=$[?(@.title=='Terrace Temperature Sensor')]`
 Query TDs with title `Terrace Temperature Sensor`.
