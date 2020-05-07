@@ -2,12 +2,12 @@ The Thing Directory API currently supports querying Thing Descriptions using JSO
 
 | Text | JSONPath | XPath 3.0 |
 |---|---|---|
-| `id` of all TDs | `$..id` | `//id` |
-| TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')]` | `//*[title='Terrace Temperature Sensor']` |
-| `id` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].id` | `//*[title='Terrace Temperature Sensor']/id` |
-| TDs with title ending with `Temperature Sensor` | `$[?(@.title=~/.*Temperature Sensor/)` | `//*[ends-with(title, 'Temperature Sensor')]` |
-| TDs with title ending with `Temperature Sensor` and created in March 2020 | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)]` | `//*[ends-with(title, 'Temperature Sensor') and starts-with(created, '2020-03-10')]` |
-| `id` and `properties` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `//*[title='Terrace Temperature Sensor']/id \| //*[title='Terrace Temperature Sensor']/properties` |
+| `id` of all TDs | `$[:].id` | `*/id` |
+| TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')]` | `*[title='Terrace Temperature Sensor']` |
+| `id` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].id` | `*[title='Terrace Temperature Sensor']/id` |
+| TDs with title ending with `Temperature Sensor` | `$[?(@.title=~/.*Temperature Sensor/)` | `*[ends-with(title, 'Temperature Sensor')]` |
+| TDs with title ending with `Temperature Sensor` and created in March 2020 | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)]` | `*[ends-with(title, 'Temperature Sensor') and starts-with(created, '2020-03-10')]` |
+| `id` and `properties` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `*[title='Terrace Temperature Sensor']/id \| *[title='Terrace Temperature Sensor']/properties` |
 | `href` of all TDs | `$..href` | `//href` |
 
 ### Example Results
