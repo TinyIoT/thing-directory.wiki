@@ -2,7 +2,8 @@ The Thing Directory API currently supports querying Thing Descriptions using JSO
 
 | Text | JSONPath | XPath* (Not Implemented) |
 |---|---|---|
-| TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')]` | `//items[title='Terrace Temperature Sensor']` <br>or simply<br> `//*[title='Terrace Temperature Sensor']` |
+| IDs of all TDs | `$..id` | `//id` |
+| TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')]` | `//*[title='Terrace Temperature Sensor']` |
 | TDs with title ending with `Temperature Sensor` | `$[?(@.title=~/.*Temperature Sensor/)` | `//*[ends-with(title, 'Temperature Sensor')]` |
 | `id` of TDs with title ending with `Temperature Sensor` and created after `2020-03-10` | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)].id` | `//*[ends-with(title, 'Temperature Sensor') and starts-with(created, '2020-03-10')]` |
 | `href` of all TDs | `$..href` | `//href` |
