@@ -7,13 +7,13 @@ The Thing Directory API currently supports querying Thing Descriptions using JSO
 | `id` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].id` | `*[title='Terrace Temperature Sensor']/id` |
 | TDs with title ending with `Temperature Sensor` | `$[?(@.title=~/.*Temperature Sensor/)` | `*[ends-with(title, 'Temperature Sensor')]` |
 | TDs with title ending with `Temperature Sensor` and created in March 2020 | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)]` | `*[ends-with(title, 'Temperature Sensor') and starts-with(created, '2020-03-10')]` |
-| `id` and `properties` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `*[title='Terrace Temperature Sensor']/id \| *[title='Terrace Temperature Sensor']/properties` |
+| `id` and `properties` of TDs with title `Terrace Temperature Sensor`* | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `*[title='Terrace Temperature Sensor']/(id,properties)` |
 | `href` of all TDs | `$..href` | `//href` |
 
+*The JSONPath and xPath results are inconsistent.
 ### Example Results
 
-#### GET `/td?fetch=$[?(@.title=='Terrace Temperature Sensor')]`
-Query TDs with title `Terrace Temperature Sensor`.
+#### Query TDs with title `Terrace Temperature Sensor`
 ```json
 {
     "items": [
@@ -54,8 +54,7 @@ Query TDs with title `Terrace Temperature Sensor`.
 }
 ```
 
-#### GET `/td?fetch=$[?(@.title=~/.*Temperature Sensor/)]`
-Query TDs with title ending with `Temperature Sensor`.
+#### Query TDs with title ending with `Temperature Sensor`
 ```json
 {
     "items": [
@@ -126,8 +125,7 @@ Query TDs with title ending with `Temperature Sensor`.
 }
 ```
 
-#### GET `/td?fetch=$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)].id`
-Query `id` of TDs with title ending with `Temperature Sensor` and created after `2020-03-10`.
+#### Query `id` of TDs with title ending with `Temperature Sensor` and created after March 2020
 ```json
 {
     "items": [
@@ -140,8 +138,7 @@ Query `id` of TDs with title ending with `Temperature Sensor` and created after 
 ```
 
 
-#### GET `/td?fetch=$..href`
-Query `href` of all TDs.
+#### Query `href` of all TDs.
 ```json
 {
     "items": [
@@ -155,9 +152,10 @@ Query `href` of all TDs.
 ```
 
 
-#### GET `/td?fetch=$[?(@.title=='Terrace Temperature Sensor')].[id,properties]`
-Query `id` and `properties` of TDs with title `Terrace Temperature Sensor`.  
+#### Query `id` and `properties` of TDs with title `Terrace Temperature Sensor`
 **Note: The structure of the results may not be desired and difficult to consume when there are more than one TD matching the query.**
+
+Result for JSONPath:
 ```json
 {
     "items": [
