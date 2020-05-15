@@ -9,6 +9,7 @@ The Thing Directory API currently supports querying Thing Descriptions using JSO
 | TDs with title ending with `Temperature Sensor` and created in March 2020 | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)]` | `*[ends-with(title, 'Temperature Sensor') and starts-with(created, '2020-03-10')]` |
 | `id` and `properties` of TDs with title `Terrace Temperature Sensor`* | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `*[title='Terrace Temperature Sensor']/(id,properties)` |
 | `href` of all TDs | `$..href` | `//href` |
+| Second to fourth TD | `$[2:4]` | `*[position() >= 2 position() < 4]` |
 
 *The JSONPath and xPath results are inconsistent.
 ### Example Results
