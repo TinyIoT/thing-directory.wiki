@@ -11,7 +11,7 @@ A sample configuration file is available at [thing-directory.json](https://githu
 
 where
 
--   **`description`** is a human-readable description for the SC
+-   **`description`** is a human-readable description for the TD
 -   **`dnssdEnabled`** is a flag enabling DNS-SD advertisement of the catalog on the network
 -   **`bindAddr`** is the HTTP bind address which the server listens on
 -   **`bindPort`** is the HTTP bind port
