@@ -1,7 +1,7 @@
 The directory is available as Docker Images as well as binaries for various architectures.
 
 ## Docker
-Run the latest build of Thing Directory with the default configuration file ([thing-directory.json](https://github.com/linksmart/thing-directory/blob/master/sample_conf/thing-directory.json)):
+Run the latest build of Thing Directory with the default [configuration file](https://github.com/linksmart/thing-directory/blob/master/sample_conf/thing-directory.json) and [TD schema](https://github.com/linksmart/thing-directory/blob/master/wot/wot_td_schema.json):
 ```
 docker run -p 8081:8081 linksmart/td
 ```
@@ -9,7 +9,7 @@ The index of the HTTP API should now be accessible at: http://localhost:8081
 
 To run a stable version of the directory, use tagged images. The tags are listed [here](https://hub.docker.com/r/linksmart/td/tags) and are similar to those on the repository.
 
-The [configurations](https://github.com/linksmart/thing-directory/wiki/Configuration) can be changed using environment variables or by mounting a directory and providing the paths in CLI arguments. For more information about the CLI arguments, set `--help` flag.
+The service [configurations](https://github.com/linksmart/thing-directory/wiki/Configuration) can be changed using environment variables. The service configuration file as well as the TD schema can be replaced by mounting a directory and providing the paths in CLI arguments. For more information about the CLI arguments, set `--help` flag.
 
 ## Binary Distribution
 1. Download the binary distribution and configuration file from [releases](https://github.com/linksmart/thing-directory/releases)
