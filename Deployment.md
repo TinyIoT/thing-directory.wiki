@@ -7,7 +7,7 @@ docker run -p 8081:8081 linksmart/td
 ```
 The index of the HTTP API should now be accessible at: http://localhost:8081
 
-To run a stable version of the directory, use tagged images. The tags are listed [here](https://hub.docker.com/r/linksmart/td/tags?page=1&ordering=last_updated) and are similar to those on the repository.
+To run a stable version of the directory, use tagged images. The tags are listed [here](https://hub.docker.com/r/linksmart/td/tags) and are similar to those on the repository.
 
 The [configurations](https://github.com/linksmart/thing-directory/wiki/Configuration) can be changed using environment variables or by mounting a directory and providing the paths in CLI arguments. For more information about the CLI arguments, set `--help` flag.
 
