@@ -1,10 +1,10 @@
-LinkSmart Thing Directory is configured using a JSON configuration file, path to which is provided via --conf flag. By default, the server looks for a configuration file at: conf/thing-directory.json
+LinkSmart Thing Directory is configured using a JSON configuration file, path to which is provided via `--conf` flag. By default, the server looks for a configuration file at: `conf/thing-directory.json`
 
 All configuration fields (except for arrays of objects) can be overridden using environment variables. Below are few examples:
 
 * `TD_HTTP_BINDPORT=8081`
 * `TD_STORAGE_TYPE=leveldb`
-* ❌TD_AUTH_AUTHORIZATION_RULES --> setting array of objects is not possible with env var
+* ❌ TD_AUTH_AUTHORIZATION_RULES --> setting array of objects is not possible with env var
 
 ## Configuration File
 A sample configuration file is available at [thing-directory.json](https://github.com/linksmart/thing-directory/blob/master/sample_conf/thing-directory.json).
