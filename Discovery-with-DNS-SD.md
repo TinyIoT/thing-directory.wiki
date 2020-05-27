@@ -1,17 +1,22 @@
+The directory is published as a [DNS-SD](https://tools.ietf.org/html/rfc6763) service using service type `_wot._tcp` and subtype `_directory`. 
+
+The instance name and domain are [configurable](https://github.com/linksmart/thing-directory/wiki/Configuration).
+
+## CLI examples to browse for service instances
 Browse `_wot._tcp` services:
 ```
-# Linux
+# Avahi Linux
 $ avahi-browse _wot._tcp
 
-# macOS
-$ dns-sd -B _wot._tcp,_directory 
+# Bonjour macOS
+$ dns-sd -B _wot._tcp 
 ```
 
 Browse `_wot._tcp` services with `_directory` subtype:
 ```bash
-# Linux
+# Avahi Linux
 $ avahi-browse _directory._sub._wot._tcp
 
-# macOS
+# Bonjour macOS
 $ dns-sd -B _wot._tcp,_directory 
 ```
