@@ -2,7 +2,7 @@ LinkSmart Thing Directory is configured using a JSON configuration file, path to
 
 All configuration fields (except for arrays of objects) can be overridden using environment variables. Below are few examples:
 
-* `TD_BINDPORT=8081`
+* `TD_HTTP_BINDPORT=8081`
 * `TD_STORAGE_TYPE=leveldb`
 * ❌TD_AUTH_AUTHORIZATION_RULES --> setting array of objects is not possible with env var
 
