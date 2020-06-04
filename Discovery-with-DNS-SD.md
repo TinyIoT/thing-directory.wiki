@@ -1,4 +1,6 @@
-The directory is published as a [DNS-SD](https://tools.ietf.org/html/rfc6763) service using service type `_wot._tcp` and subtype `_directory`. 
+The directory is published as a [DNS-SD](https://tools.ietf.org/html/rfc6763) service with:
+* Service Type: `_wot._tcp`
+* Subtype: `_directory` 
 
 The instance name and domain are [configurable](https://github.com/linksmart/thing-directory/wiki/Configuration).
 
