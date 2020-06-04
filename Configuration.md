@@ -22,6 +22,7 @@ where
         -   **`enabled`** is a boolean flag to enable the DNS-SD service registration
         -   **`instance`** is the instance portion of the [Service Instance Name](https://tools.ietf.org/html/rfc6763#section-4.1)
         -   **`domain`** is the domain portion of the [Service Instance Name](https://tools.ietf.org/html/rfc6763#section-4.1)
+        -   **`interface`** is to limit the networking interface on which the service is announced. When empty, the sevice is announced to all interfaces.
 
 - **`serviceCatalog`** is the optional server information for a [Service Catalog](https://github.com/linksmart/service-catalog)
 	-   **`discover`** is a flag to enable automatic discovery of the Service Catalog
