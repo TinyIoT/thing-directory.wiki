@@ -38,5 +38,5 @@ where
             -   **`provider`** is the name of a supported auth provider (i.e. currently only `keycloak`)
             -   **`providerURL`** is the URL of the auth provider endpoint
             -   **`clientID`** is the ID of the client in the authentication provider
-            -   **`basicEnabled`** is a boolean flag to enable Basic Authentication and exchange credentials with the authentication provider using OAuth2 Client Credentials grant type.
+            -   **`basicEnabled`** is a boolean flag to enable Basic Authentication. This allows the server to exchange credentials (provided as basic auth header) with the authentication provider for a token on behalf of the user. Note: This should be enabled only if the requests are served over TLS. [More info](https://github.com/linksmart/go-sec/wiki/Authentication#basic-authentication).
             -   **`authorization`** - optional, see [authorization configuration](https://github.com/linksmart/go-sec/wiki/Authorization)
