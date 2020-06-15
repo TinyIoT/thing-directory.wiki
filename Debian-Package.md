@@ -6,9 +6,12 @@
 Config files are at `/etc/thing-directory`. You will find `settings.json` here, also you find the `wot_td_schema.json`
 
 [More about configuration](Configuration)
-## Start and Stop
+## Service handling
+The service is activated during installation, but not starts automatically.  
 You can start and stop the service with `systemctl`
 * Starting `systemctl start thing-directory.service`
 * Stopping `systemctl stop thing-directory.service`
 * Restart `systemctl restart thing-directory.service`
 * Status `systemctl status thing-directory.service`
+## Logfiles
+The output of stdout is piped to /dev/null, and the output of stderr is visible with `journalctl -u thing-directory`
