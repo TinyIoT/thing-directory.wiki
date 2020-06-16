@@ -4,12 +4,12 @@ The directory is published as a [DNS-SD](https://tools.ietf.org/html/rfc6763) se
 
 The instance name and domain are [configurable](https://github.com/linksmart/thing-directory/wiki/Configuration).
 
-## CLI examples to browse for available service instances
-Browse and resolve instances with `_wot._tcp` type and `_directory` subtype:
+## CLI examples
+Browse and resolve (lookup) instances with `_wot._tcp` type and `_directory` subtype:
 
 **Avahi (Linux)**
 ```bash
-$ avahi-browse _directory._sub._wot._tcp -r
+$ avahi-browse _directory._sub._wot._tcp --resolve
 +   eth0 IPv6 Local Thing Directory                         _wot._tcp            local
 +   eth0 IPv4 Local Thing Directory                         _wot._tcp            local
 =   eth0 IPv6 Local Thing Directory                         _wot._tcp            local
@@ -26,6 +26,7 @@ $ avahi-browse _directory._sub._wot._tcp -r
 
 **Bonjour (macOS/windows)**
 ```bash
+# Browse
 % dns-sd -B _wot._tcp,_directory                       
 Browsing for _wot._tcp,_directory
 DATE: ---Tue 16 Jun 2020---
@@ -34,6 +35,7 @@ Timestamp     A/R    Flags  if Domain               Service Type         Instanc
 11:30:43.392  Add        2   5 local.               _wot._tcp.           Local Thing Directory
 ^C
 
+# Lookup
 % dns-sd -L "Local Thing Directory" _wot._tcp local
 Lookup Local Thing Directory._wot._tcp.local
 DATE: ---Tue 16 Jun 2020---
