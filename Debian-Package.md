@@ -1,18 +1,28 @@
-# Debian Package
 ## Download and Installation
-* Download latest release from github `https://github.com/linksmart/thing-directory/releases`
-* Install with `sudo dpkg -i thing-directory_v1.0.0-beta.14_amd64.deb`
-* Copy the configfile from example to the real one `cp /etc/thing-directory/settings.json.example /etc/thing-directory/settings.json` and customise it.
+* Download latest release from [github releases](https://github.com/linksmart/thing-directory/releases)
+* Install:
+    ```bash
+    sudo dpkg -i thing-directory_<version>_<arch>.deb
+    ```
+* Create a config file from the example:
+    ```bash
+    cp /etc/thing-directory/settings.json.example /etc/thing-directory/settings.json
+    ```
+* Customize the configuration file
+
 ## Configuration
 Config files are at `/etc/thing-directory`. You will find `settings.json` here, also you find the `wot_td_schema.json`
 
 [More about configuration](Configuration)
+
 ## Service handling
-The service is activated during installation, but not starts automatically.  
+The service is activated during installation, but it does not start automatically.  
+
 You can start and stop the service with `systemctl`
-* Starting `systemctl start thing-directory.service`
-* Stopping `systemctl stop thing-directory.service`
+* Start `systemctl start thing-directory.service`
+* Stop `systemctl stop thing-directory.service`
 * Restart `systemctl restart thing-directory.service`
 * Status `systemctl status thing-directory.service`
-## Logfiles
-The output is visible with `journalctl -u thing-directory`
+
+## Logs
+Logs can be queried using journalctl: `journalctl -u thing-directory`
