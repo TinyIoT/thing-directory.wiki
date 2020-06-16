@@ -2,6 +2,7 @@
 ## Download and Installation
 * Download latest release from github `https://github.com/linksmart/thing-directory/releases`
 * Install with `sudo dpkg -i thing-directory_v1.0.0-beta.14_amd64.deb`
+* Copy the configfile from example to the real one `cp /etc/thing-directory/settings.json.example /etc/thing-directory/settings.json` and customise it.
 ## Configuration
 Config files are at `/etc/thing-directory`. You will find `settings.json` here, also you find the `wot_td_schema.json`
 
