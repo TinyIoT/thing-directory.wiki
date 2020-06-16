@@ -15,4 +15,4 @@ You can start and stop the service with `systemctl`
 * Restart `systemctl restart thing-directory.service`
 * Status `systemctl status thing-directory.service`
 ## Logfiles
-The output of stdout is piped to /dev/null, and the output of stderr is visible with `journalctl -u thing-directory`
+The output is visible with `journalctl -u thing-directory`
