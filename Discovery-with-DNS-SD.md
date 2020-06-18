@@ -10,13 +10,7 @@ Browse and resolve (lookup) instances with `_wot._tcp` type and `_directory` sub
 **Avahi (Linux)**
 ```bash
 $ avahi-browse _directory._sub._wot._tcp --resolve
-+   eth0 IPv6 Local Thing Directory                         _wot._tcp            local
 +   eth0 IPv4 Local Thing Directory                         _wot._tcp            local
-=   eth0 IPv6 Local Thing Directory                         _wot._tcp            local
-   hostname = [raspi.local]
-   address = [192.168.1.113]
-   port = [8081]
-   txt = ["version=master" "td=/td"]
 =   eth0 IPv4 Local Thing Directory                         _wot._tcp            local
    hostname = [raspi.local]
    address = [192.168.1.113]
