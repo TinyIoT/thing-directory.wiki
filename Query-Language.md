@@ -1,15 +1,31 @@
 The Thing Directory API currently supports querying Thing Descriptions using JSONPath expressions.
 
+### Filtering
 | Text | JSONPath | XPath 3.0 |
 |---|---|---|
-| `id` of all TDs | `$[:].id` | `*/id` |
 | TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')]` | `*[title='Terrace Temperature Sensor']` |
-| `id` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].id` | `*[title='Terrace Temperature Sensor']/id` |
 | TDs with title ending with `Temperature Sensor` | `$[?(@.title=~/.*Temperature Sensor/)` | `*[ends-with(title, 'Temperature Sensor')]` |
 | TDs with title ending with `Temperature Sensor` and created in March 2020 | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)]` | `*[ends-with(title, 'Temperature Sensor') and starts-with(created, '2020-03-10')]` |
-| `id` and `properties` of TDs with title `Terrace Temperature Sensor`* | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `*[title='Terrace Temperature Sensor']/(id,properties)` |
-| `href` of all TDs | `$..href` | `//href` |
 | Second to fourth TD | `$[2:4]` | `*[position() >= 2 position() < 4]` |
+
+Response: Paginated array of TDs
+
+### Selection
+| Text | JSONPath | XPath 3.0 |
+|---|---|---|
+| all `id` of TDs | `$[:].id` | `*/id` |
+| all `properties.status` objects of TDs | `$.[:].properties.status` | `*/properties/status` |
+| all `href` values | `$..href` | `//href` |
+
+Response: Paginated array of selected items
+
+### Filtering with selection
+| Text | JSONPath | XPath 3.0 |
+|---|---|---|
+| `id` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].id` | `*[title='Terrace Temperature Sensor']/id` |
+| `id` and `properties` of TDs with title `Terrace Temperature Sensor`* | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `*[title='Terrace Temperature Sensor']/(id,properties)` |
+
+Response: Paginated array of selected items
 
 *The JSONPath and xPath results are inconsistent.
 ### Example Results
