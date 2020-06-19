@@ -1,4 +1,4 @@
-The Thing Directory API currently supports querying Thing Descriptions using JSONPath expressions.
+The Thing Directory API currently supports querying Thing Descriptions using JSONPath and XPath expressions with the help of [jsonslice](https://github.com/bhmj/jsonslice/blob/master/README.md) and [xpath](https://github.com/antchfx/xpath/blob/master/README.md) libraries respectively. The syntax is limited to those implementations.
 
 ### Filtering
 | Text | JSONPath | XPath 3.0 |
