@@ -4,11 +4,7 @@
     ```bash
     sudo dpkg -i thing-directory_<version>_<arch>.deb
     ```
-3. Create a config file from the example:
-    ```bash
-    cp /etc/thing-directory/settings.json.example /etc/thing-directory/settings.json
-    ```
-4. Customize the configuration file
+3. Customize the configuration file in `/etc/thing-directory/settings.json`
 
 ## Configuration
 Config files are at `/etc/thing-directory`. You will find `settings.json` here, also you find the `wot_td_schema.json`
