@@ -13,13 +13,14 @@ Configuration files are at `/etc/thing-directory`:
 [More about configuration](Configuration)
 
 ## Service handling
-The service is activated during installation, but it does not start automatically.  
+The service is enabled during installation and starts automatically after each boot. 
 
-You can start and stop the service with `systemctl`
-* Start `systemctl start thing-directory.service`
-* Stop `systemctl stop thing-directory.service`
-* Restart `systemctl restart thing-directory.service`
-* Status `systemctl status thing-directory.service`
+You can manage the service with `systemctl`
+* Start `systemctl start thing-directory`
+* Stop `systemctl stop thing-directory`
+* Restart `systemctl restart thing-directory`
+* Status `systemctl status thing-directory`
+* Disable `systemctl disable thing-directory`
 
 ## Logs
 Logs can be queried using journalctl: `journalctl -u thing-directory`
