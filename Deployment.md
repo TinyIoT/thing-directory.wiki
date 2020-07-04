@@ -23,4 +23,4 @@ For more information about the CLI arguments, set `--help` flag.
 Refer to [configurations](https://github.com/linksmart/thing-directory/wiki/Configuration) for details on the configuration parameters.
 
 ## Debian Package
-See [Debian Package](Debian Package)
+See [Debian Package](Debian-Package)
