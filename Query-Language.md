@@ -29,9 +29,10 @@ Response: Paginated array of selected items
 | `id` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].id` | `*[title='Terrace Temperature Sensor']/id` |
 | `id` and `properties` of TDs with title `Terrace Temperature Sensor`<sup>2</sup> | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `*[title='Terrace Temperature Sensor']/(id,properties)` |
 
+<sup>2</sup>The JSONPath and xPath results are inconsistent.
+
 Response: Paginated array of selected items
 
-<sup>2</sup>The JSONPath and xPath results are inconsistent.
 ### Example Results
 
 #### Query TDs with title `Terrace Temperature Sensor`
