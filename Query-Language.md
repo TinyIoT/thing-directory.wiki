@@ -5,11 +5,12 @@ The Thing Directory API currently supports querying Thing Descriptions using JSO
 |---|---|---|
 | TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')]` | `*[title='Terrace Temperature Sensor']` |
 | TDs with title ending with `Temperature Sensor` | `$[?(@.title=~/.*Temperature Sensor/)` | `*[ends-with(title, 'Temperature Sensor')]` |
-| TDs with title ending with `Temperature Sensor` and created in March 2020 | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)]` | `*[ends-with(title, 'Temperature Sensor') and starts-with(created, '2020-03-10')]` |
+| TDs with title ending with `Temperature Sensor` and created in March 2020 | `$[?(@.title=~/.*Temperature Sensor/ && @.created=~/2020-03-10/)]`<sup>1</sup> | `*[ends-with(title, 'Temperature Sensor') and starts-with(created, '2020-03-10')]` |
 | TDs with form href values starting with `http`  | not supported by the library | `*[*/*/forms/*[starts-with(href, 'http')]]` |
 | TDs with `version.v:hardware` (namespace: v) equal to `"1.0"` | `$[?(@.version.'v:hardware'=='1.0')` | ?? |
 | Second to fourth TD | `$[2:4]` | `*[position()>=2 and position()<4]` |
 
+<sup>1</sup> Because of the `&` character, the query must be encoded.
 
 Response: Paginated array of TDs
 
@@ -26,11 +27,11 @@ Response: Paginated array of selected items
 | Text | JSONPath | XPath 3.0 |
 |---|---|---|
 | `id` of TDs with title `Terrace Temperature Sensor` | `$[?(@.title=='Terrace Temperature Sensor')].id` | `*[title='Terrace Temperature Sensor']/id` |
-| `id` and `properties` of TDs with title `Terrace Temperature Sensor`* | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `*[title='Terrace Temperature Sensor']/(id,properties)` |
+| `id` and `properties` of TDs with title `Terrace Temperature Sensor`<sup>2</sup> | `$[?(@.title=='Terrace Temperature Sensor')].[id,properties]` | `*[title='Terrace Temperature Sensor']/(id,properties)` |
 
 Response: Paginated array of selected items
 
-*The JSONPath and xPath results are inconsistent.
+<sup>2</sup>The JSONPath and xPath results are inconsistent.
 ### Example Results
 
 #### Query TDs with title `Terrace Temperature Sensor`
