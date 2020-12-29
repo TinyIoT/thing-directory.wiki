@@ -201,3 +201,21 @@ Response: Paginated array of selected items
     "total": 2
 }
 ```
+
+## Limitations
+
+### JSONPath
+
+####  Filtering with recursive descent
+The library doesn't support recursive descent inside for filtering. E.g. to filter all TDs that have href with `http` scheme. [More info](https://github.com/w3c/wot-testing/issues/29#issuecomment-646631968)
+
+#### Filtering with date-time
+The library doesn't support ISO8601 date-time comparison. There is no common way or operator for ISO8601 date-time comparison in JSONPath. 
+
+Unix time comparison is possible with numeric operators.
+
+### XPath
+
+Unclear:
+- Filtering TDs with date comparison. E.g. TDs with `created` after `2020-06-26T09:48:49.322866274Z`.
+- Filtering TDs with attributes that have a namespace. E.g. TDs with `v:firmware` equal to `0.9.1`
