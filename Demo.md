@@ -14,7 +14,7 @@ For API documentation and other details, visit the [wiki](https://github.com/lin
 ## Access Control
 All endpoints are open to public as read-only.
 
-Write access requires authentication using bearer tokens or as basic auth.
+Write access requires authentication using bearer tokens or as basic auth, which is only available to [W3C Testing](https://github.com/w3c/wot-testing) plugfest participants.
 
 ### Authenticate with Bearer Token
 The token should be obtained from the designated OpenID Connect Provider.
