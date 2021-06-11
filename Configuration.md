@@ -16,7 +16,7 @@ where
 
 -   **`description`** is a human-readable description for the TD
 -   **`validation`**
-    -   **`jsonSchemas`** is an array of paths to JSON Schema files used for input validation
+    -   **`jsonSchemas`** is an array of paths to JSON Schema files used for input validation; see [validation](#validation)
 -   **`storage`** is the configuration of the storage backend
     -   **`type`** is the type of the backend (i.e. currently only `leveldb`)
     -   **`dsn`** is the Data Source Name for storage backend (for `leveldb`, the dsn may be relative or absolute directory path)
@@ -44,3 +44,24 @@ where
             -   **`clientID`** is the ID of the client in the authentication provider
             -   **`basicEnabled`** is a boolean flag to enable Basic Authentication. This allows the server to exchange credentials (provided as basic auth header) with the authentication provider for a token on behalf of the user. Note: This should be enabled only if the requests are served over TLS. [More info](https://github.com/linksmart/go-sec/wiki/Authentication#basic-authentication).
             -   **`authorization`** - optional, see [authorization configuration](https://github.com/linksmart/go-sec/wiki/Authorization)
+
+## Validation
+By default, the inputs are not validated. Validation can be done using one or more JSON Schema documents. To enable validation, the path to locally available JSON Schema files should be set in server configuration.
+
+E.g. download WoT TD and Discovery validation files:
+```bash
+curl https://raw.githubusercontent.com/w3c/wot-thing-description/REC1.0/validation/td-json-schema-validation.json --create-dirs -o conf/wot_td_schema.json
+curl https://raw.githubusercontent.com/w3c/wot-discovery/main/validation/td-discovery-extensions-json-schema.json --create-dirs -o conf/wot_discovery_schema.json
+```
+
+Pass the file paths to server either in configuration file:
+```json
+  "validation": {
+    "jsonSchemas": ["conf/wot_td_schema.json", "conf/wot_discovery_schema.json"]
+  },
+```
+
+or as an environment variable:
+```
+TD_VALIDATION_JSONSCHEMAS="conf/wot_td_schema.json,conf/wot_discovery_schema.json"
+```
