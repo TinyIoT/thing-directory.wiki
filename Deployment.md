@@ -9,7 +9,9 @@ The index of the HTTP API should now be accessible at: http://localhost:8081
 
 To run a stable version of the directory, use tagged images. The tags are listed [here](https://hub.docker.com/r/linksmart/td/tags) and are similar to those on the repository.
 
-The service [configurations](Configuration) can be changed using environment variables. The service configuration file can be replaced by mounting the directory/file and providing the path as CLI argument. For more information about the CLI arguments, set `--help` flag.
+The server [configurations](Configuration) can be changed using environment variables or by replacing the entire configuration file by mounting a directory/file and providing the path as CLI argument. For more information about the CLI arguments, set `--help` flag.
+
+The Docker image includes default JSON Schema for input validation. The path to these default files are set in server configuration. 
 
 ## Binary Distribution
 1. Download the binary distribution and configuration file from [releases](https://github.com/linksmart/thing-directory/releases)
@@ -20,6 +22,8 @@ The service [configurations](Configuration) can be changed using environment var
 For more information about the CLI arguments, set `--help` flag.
 
 Refer to [configurations](Configuration) for details on the configuration parameters.
+
+By default, the inputs are not validated. Validation should be enabled explicitly as part of server configuration.
 
 ## Debian Package
 See [Debian Package](Debian-Package)
