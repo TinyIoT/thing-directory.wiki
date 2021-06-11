@@ -9,7 +9,7 @@ The index of the HTTP API should now be accessible at: http://localhost:8081
 
 To run a stable version of the directory, use tagged images. The tags are listed [here](https://hub.docker.com/r/linksmart/td/tags) and are similar to those on the repository.
 
-The service [configurations](Configuration) can be changed using environment variables. The service configuration file as well as the TD schema can be replaced by mounting a directory and providing the paths in CLI arguments. For more information about the CLI arguments, set `--help` flag.
+The service [configurations](Configuration) can be changed using environment variables. The service configuration file can be replaced by mounting the directory/file and providing the path as CLI argument. For more information about the CLI arguments, set `--help` flag.
 
 ## Binary Distribution
 1. Download the binary distribution and configuration file from [releases](https://github.com/linksmart/thing-directory/releases)
