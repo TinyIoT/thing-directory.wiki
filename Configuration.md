@@ -4,7 +4,10 @@ All configuration fields (except for arrays of objects) can be overridden using 
 
 * `TD_HTTP_BINDPORT=8081`
 * `TD_STORAGE_TYPE=leveldb`
+* `TD_VALIDATION_JSONSCHEMAS="conf/wot_td_schema.json,conf/wot_discovery_schema.json"`
 * ❌ TD_AUTH_AUTHORIZATION_RULES --> setting array of objects is not possible with env var
+
+For additional usage guides on passing configuration arguments using environment variables, see [envconfig]( https://github.com/kelseyhightower/envconfig/blob/master/README.md).
 
 ## Configuration File
 A sample configuration file is available at [thing-directory.json](https://github.com/linksmart/thing-directory/blob/master/sample_conf/thing-directory.json).
@@ -12,7 +15,8 @@ A sample configuration file is available at [thing-directory.json](https://githu
 where
 
 -   **`description`** is a human-readable description for the TD
-
+-   **`validation`**
+    -   **`jsonSchemas`** is an array of paths to JSON Schema files used for input validation
 -   **`storage`** is the configuration of the storage backend
     -   **`type`** is the type of the backend (i.e. currently only `leveldb`)
     -   **`dsn`** is the Data Source Name for storage backend (for `leveldb`, the dsn may be relative or absolute directory path)
