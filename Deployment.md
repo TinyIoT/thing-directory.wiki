@@ -1,7 +1,7 @@
 The directory is available as Docker Images as well as binaries for various architectures.
 
 ## Docker
-Run the latest build of Thing Directory with the default [configuration file](https://github.com/linksmart/thing-directory/blob/master/sample_conf/thing-directory.json) and [TD schema](https://github.com/linksmart/thing-directory/blob/master/wot/wot_td_schema.json):
+Run the latest build of Thing Directory with the default [configuration file](https://github.com/linksmart/thing-directory/blob/master/sample_conf/thing-directory.json):
 ```
 docker run -p 8081:8081 linksmart/td
 ```
@@ -13,10 +13,9 @@ The service [configurations](Configuration) can be changed using environment var
 
 ## Binary Distribution
 1. Download the binary distribution and configuration file from [releases](https://github.com/linksmart/thing-directory/releases)
-2. Download the WoT Thing Description JSON Schema document. E.g. [wot_td_schema.json](https://raw.githubusercontent.com/linksmart/thing-directory/master/wot/wot_td_schema.json)
-3. Run, e.g. in Linux/AMD64:
+2. Run, e.g. in Linux/AMD64:
 ```
-./thing-directory-linux-amd64 --conf ./thing-directory.json --schema ./wot_td_schema.json
+./thing-directory-linux-amd64 --conf ./thing-directory.json
 ```
 For more information about the CLI arguments, set `--help` flag.
 
