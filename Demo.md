@@ -1,3 +1,7 @@
+THE DEMO SERVER IS NO LONGER AVAILABLE
+
+***
+
 A public instance of the LinkSmart Thing Directory is available at the following endpoint for testing purposes:
 
 Service root endpoint:   
