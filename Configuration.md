@@ -1,4 +1,4 @@
-LinkSmart Thing Directory is configured using a JSON configuration file, path to which is provided via `--conf` flag. By default, the server looks for a configuration file at: `conf/thing-directory.json`
+The server is configured using a JSON configuration file, path to which is provided via `--conf` flag. By default, the server looks for a configuration file at: `conf/thing-directory.json`
 
 All configuration fields (except for arrays of objects) can be overridden using environment variables. Below are few examples:
 
@@ -10,7 +10,7 @@ All configuration fields (except for arrays of objects) can be overridden using 
 For additional usage guides on passing configuration arguments using environment variables, see [envconfig]( https://github.com/kelseyhightower/envconfig/blob/master/README.md).
 
 ## Configuration File
-A sample configuration file is available at [thing-directory.json](https://github.com/linksmart/thing-directory/blob/master/sample_conf/thing-directory.json).
+A sample configuration file is available at [thing-directory.json](https://github.com/tinyiot/thing-directory/blob/master/sample_conf/thing-directory.json).
 
 where
 

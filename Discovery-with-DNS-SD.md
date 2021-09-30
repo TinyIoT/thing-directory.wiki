@@ -2,7 +2,7 @@ The directory is published as a [DNS-SD](https://tools.ietf.org/html/rfc6763) se
 * Service Type: `_wot._tcp`
 * Subtype: `_directory` 
 
-The instance name and domain are [configurable](https://github.com/linksmart/thing-directory/wiki/Configuration).
+The instance name and domain are [configurable](https://github.com/tinyiot/thing-directory/wiki/Configuration).
 
 ## CLI examples
 Browse and resolve (lookup) instances with `_wot._tcp` type and `_directory` subtype:

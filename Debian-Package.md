@@ -1,5 +1,5 @@
 ## Download and Installation
-1. Download latest release from [github releases](https://github.com/linksmart/thing-directory/releases)
+1. Download latest release from [github releases](https://github.com/tinyiot/thing-directory/releases)
 2. Install:
     ```bash
     sudo dpkg -i thing-directory_<version>_<arch>.deb
