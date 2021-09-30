@@ -1,3 +1,7 @@
+DEBIAN PACKAGES ARE CURRENTLY NOT AVAILABLE
+
+***
+
 ## Download and Installation
 1. Download latest release from [github releases](https://github.com/tinyiot/thing-directory/releases)
 2. Install:
