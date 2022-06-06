@@ -25,5 +25,5 @@ Refer to [configurations](Configuration) for details on the configuration parame
 
 By default, the inputs are not validated. Validation should be enabled explicitly as part of server configuration.
 
-## Debian Package
-See [Debian Package](Debian-Package)
+## Snap Package
+Refer to the Snap Store and follow the installation instructions: https://snapcraft.io/thing-directory
