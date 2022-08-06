@@ -33,6 +33,7 @@ Response: Paginated array of selected items
 
 Response: Paginated array of selected items
 
+<!--
 ### Example Results
 
 #### Query TDs with title `Terrace Temperature Sensor`
@@ -201,7 +202,7 @@ Response: Paginated array of selected items
     "total": 2
 }
 ```
-
+-->
 ## Limitations
 
 ### JSONPath
